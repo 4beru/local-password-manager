@@ -49,7 +49,7 @@ export const TitleBar = () => {
         onDoubleClick={handleToggleMaximize}
       >
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 8, px: 1 }}>
-          <Typography variant="body2" sx={{ opacity: 0.8 }}>Kagi Password Manager</Typography>
+          <Typography variant="body2" sx={{ opacity: 0.8 }}>MPass Password Manager</Typography>
         </Box>
         <Box sx={{ display: 'flex', alignItems: 'center' }}>
           <Tooltip title="Minimize">

@@ -68,7 +68,7 @@ export const AuthScreen = () => {
         >
           <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 2 }}>
             <Typography variant="h4" sx={{ fontWeight: 700, letterSpacing: -0.2 }}>
-              Kagi
+              MPass
             </Typography>
             <Typography variant="body2" color="text.secondary">
               {hasVault ? 'Unlock' : 'Create'}

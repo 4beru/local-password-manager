@@ -1,4 +1,4 @@
-name: kagi-releases
+name: mpass-releases
 on:
   push:
     tags:
@@ -38,7 +38,7 @@ jobs:
       - name: Upload release artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: kagi-${{ runner.os }}-release
+          name: mpass-${{ runner.os }}-release
           path: |
             dist/**/*.exe
             dist/**/*.dmg
@@ -64,7 +64,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tag_name: ${{ github.ref_name }}
-          name: Kagi ${{ github.ref_name }}
+          name: MPass ${{ github.ref_name }}
           draft: false
           prerelease: false
           generate_release_notes: true

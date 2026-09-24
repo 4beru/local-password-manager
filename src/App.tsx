@@ -24,7 +24,7 @@ function App() {
         <CircularProgress />
       </Box>
     }>
-      {loading && <LoadingOverlay open={true} message="Loading Kagi" />}
+      {loading && <LoadingOverlay open={true} message="Loading MPass" />}
       {!isUnlocked ? <AuthScreen /> : <Dashboard />}
     </Suspense>
   )

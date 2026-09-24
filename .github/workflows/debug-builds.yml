@@ -1,4 +1,4 @@
-name: kagi-debug-builds
+name: mpass-debug-builds
 on:
   push:
     branches:
@@ -37,7 +37,7 @@ jobs:
       - name: Upload debug artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: kagi-${{ runner.os }}-debug
+          name: mpass-${{ runner.os }}-debug
           path: |
             dist/**/*.exe
             dist/**/*.dmg

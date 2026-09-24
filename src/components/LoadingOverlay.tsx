@@ -8,7 +8,7 @@ type LoadingOverlayProps = {
 }
 
 const defaultGifUrl = new URL('../assets/loading.gif', import.meta.url).href
-const getGifUrl = () => localStorage.getItem('kagiLoadingGif') || defaultGifUrl
+const getGifUrl = () => localStorage.getItem('mpassLoadingGif') || defaultGifUrl
 
 export const LoadingOverlay = ({ open, minDurationMs = 5000, message }: LoadingOverlayProps) => {
   const sinceRef = useRef(0)

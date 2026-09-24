@@ -1,5 +1,5 @@
 {
-  "name": "kagi",
+  "name": "mpass",
   "description": "A Fast Minimal and Secure Local Password Manager.",
   "author": {
     "name": "Koiverse",
@@ -15,8 +15,8 @@
     "preview": "vite preview"
   },
   "build": {
-    "appId": "moe.koiverse.kagi",
-    "productName": "Kagi",
+    "appId": "moe.koiverse.mpass",
+    "productName": "MPass",
     "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
     "win": {
       "target": [

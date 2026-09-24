@@ -62,7 +62,7 @@ const TITLEBAR_HEIGHT = 32
 const HEADER_HEIGHT = 64
 const TOP_OFFSET = TITLEBAR_HEIGHT + HEADER_HEIGHT
 const TOP_SPACING = TOP_OFFSET / 8
-const APP_NAME = 'Kagi'
+const APP_NAME = 'MPass'
 const AUTHOR_NAME = 'Koiverse'
 const GITHUB_URL = 'https://github.com/koiverse/kagi'
 const WEBSITE_URL = 'https://koiiverse.cloud'
@@ -267,7 +267,7 @@ export const Dashboard = () => {
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = 'kagi-export.csv'
+    a.download = 'mpass-export.csv'
     document.body.appendChild(a)
     a.click()
     a.remove()
@@ -333,7 +333,7 @@ export const Dashboard = () => {
         })}
       >
         <Typography variant="h4" noWrap component="div" sx={{ flexGrow: 1 }}>
-          Kagi
+          MPass
         </Typography>
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
           <Button
@@ -434,7 +434,7 @@ export const Dashboard = () => {
             backdropFilter: 'blur(16px)',
           })}>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-              <Avatar src="/icon.png" alt="Kagi" sx={{ width: 32, height: 32, bgcolor: 'transparent' }} />
+              <Avatar src="/icon.png" alt="MPass" sx={{ width: 32, height: 32, bgcolor: 'transparent' }} />
               <Box sx={{ flexGrow: 1, minWidth: 0 }}>
                 <Typography variant="subtitle2" noWrap>{APP_NAME}</Typography>
                 <Typography variant="caption" color="text.secondary" noWrap>{AUTHOR_NAME}</Typography>

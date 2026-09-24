@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="public/icon.png" width="100px" alt="Kagi"/>
+  <img src="public/icon.png" width="100px" alt="MPass"/>
 </div>
 
-<h1 align="center">Kagi</h1>
+<h1 align="center">MPass</h1>
 
 <p align="center">
-  Kagi (鍵) — meaning <i>key</i><br/>
+  MPass<br/>
   <b>Fast, minimal, and secure local password manager</b>
 </p>
 
@@ -28,7 +28,7 @@
 
 ## Overview
 
-Kagi is a **local-first password manager** built for users who prioritize privacy, performance, and control.  
+MPass is a **local-first password manager** built for users who prioritize privacy, performance, and control.  
 All credentials remain **exclusively on your device**, encrypted using **AES-256-GCM**.
 
 There is no cloud synchronization, telemetry, or third-party dependency. Your data never leaves your machine unless you explicitly export it.
@@ -65,13 +65,13 @@ There is no cloud synchronization, telemetry, or third-party dependency. Your da
 
 ### Threat Model
 
-Kagi is designed with the following assumptions:
+MPass is designed with the following assumptions:
 
 - Network traffic is untrusted
 - External services should not be trusted with secrets
 - Local attackers without elevated privileges are possible
 
-Kagi does **not** protect against:
+MPass does **not** protect against:
 - Fully compromised operating systems (kernel-level access)
 - Physical access to an unlocked device
 - Keyloggers or memory inspection by privileged malware
@@ -94,9 +94,9 @@ No secrets are transmitted, synchronized, or processed remotely.
 
 ---
 
-## Comparison: Kagi vs Cloud Password Managers
+## Comparison: MPass vs Cloud Password Managers
 
-| Feature / Aspect            | Kagi (Local-First) | Cloud-Based Managers |
+| Feature / Aspect            | MPass (Local-First) | Cloud-Based Managers |
 |----------------------------|:------------------:|:--------------------:|
 | Data stored locally        | ✅ Yes             | ❌ No                |
 | Cloud synchronization     | ❌ No              | ✅ Yes               |

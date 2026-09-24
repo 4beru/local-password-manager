@@ -6,7 +6,7 @@ const crypto = require("node:crypto");
 process.env.DIST = path.join(__dirname, "../dist");
 process.env.VITE_PUBLIC = electron.app.isPackaged ? process.env.DIST : path.join(process.env.DIST, "../public");
 let win;
-const VAULT_FILE = "kagi-vault.enc";
+const VAULT_FILE = "mpass-vault.enc";
 const ALGORITHM = "aes-256-gcm";
 function createWindow() {
   const iconPath = path.join(__dirname, "../public/icon.ico");
