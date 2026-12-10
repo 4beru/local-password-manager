@@ -38,6 +38,7 @@ jobs:
       - name: Upload release artifacts
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: mpass-${{ runner.os }}-release
           path: |
             dist/**/*.exe
